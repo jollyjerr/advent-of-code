@@ -1,0 +1,2 @@
+run day_number:
+    cd {{day_number}} && python3 main.py
